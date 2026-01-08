@@ -574,11 +574,11 @@ docker compose pull
 ### Documentation
 
 - [README.md](../README.md) - Project overview
-- [Chapter 1: Overview](01-OVERVIEW.md) - Introduction
-- [Chapter 2: Quick Start](02-QUICK-START.md) - Get started in 5 minutes
-- [Chapter 13: Testing](13-TESTING.md) - Testing guide
-- [Chapter 14: Development](14-DEVELOPMENT.md) - Dev environment
-- [Chapter 15: Deployment](15-DEPLOYMENT.md) - Railway deployment
+- [Chapter 1: Overview](01-OVERVIEW) - Introduction
+- [Chapter 2: Quick Start](02-QUICK-START) - Get started in 5 minutes
+- [Chapter 13: Testing](13-TESTING) - Testing guide
+- [Chapter 14: Development](14-DEVELOPMENT) - Dev environment
+- [Chapter 15: Deployment](15-DEPLOYMENT) - Railway deployment
 
 ### External Resources
 
