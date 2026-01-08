@@ -573,7 +573,6 @@ docker compose pull
 
 ### Documentation
 
-- [README.md](../README.md) - Project overview
 - [Chapter 1: Overview](01-overview) - Introduction
 - [Chapter 2: Quick Start](02-quick-start) - Get started in 5 minutes
 - [Chapter 13: Testing](13-testing) - Testing guide
