@@ -103,7 +103,7 @@ CashPilot provides:
 
 ### Modern Stack
 - **Backend**: FastAPI 0.128.0+ with async/await patterns
-- **Database**: PostgreSQL 16+ with SQLAlchemy 2.0.35 async ORM
+- **Database**: PostgreSQL with SQLAlchemy 2.0.35 async ORM
 - **Frontend**: Server-rendered Jinja2 templates with HTMX 1.9.10 for interactivity
 - **Styling**: Tailwind CSS 4.1.18 + DaisyUI 5.5.14 components
 - **DevOps**: Docker containerization, Railway deployment, GitHub auto-deploy
@@ -195,13 +195,9 @@ All architectural decisions documented in `/docs/architecture-decisions.md`. Key
 - **Want Architecture Details?** Skip to Chapter 4 (Architecture)
 - **Looking for API Docs?** Jump to Chapter 7 (API Reference)
 - **Need Setup Help?** See Chapter 14 (Development)
-- **Testing Guide?** Check Chapter 13 (Testing)
-- **Deployment Help?** See Chapter 15 (Deployment)
-- **Troubleshooting?** Browse Chapter 19 (Troubleshooting)
-- **Quick Reference?** See Chapter 20 (Reference)
 
 ---
 
-**Last Updated**: 2026-01-07  
+**Last Updated**: 2025-01-07  
 **Version**: 1.0.0  
 **Author**: Luis Fernando Villalba
