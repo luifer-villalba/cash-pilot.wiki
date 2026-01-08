@@ -61,10 +61,9 @@ Follow [Chapter 15: Deployment](15-deployment) → [Chapter 19: Troubleshooting]
 
 ## 📦 Project Information
 
-- **Live Instance**: https://cash-pilot-production.up.railway.app
 - **Stack**: FastAPI + PostgreSQL + Docker + HTMX + DaisyUI
-- **Status**: Production-ready with 167+ tests
-- **Purpose**: Multi-location pharmacy cash reconciliation (Paraguay)
+- **Status**: Production-ready with 262+ tests
+- **Purpose**: Multi-location business cash reconciliation (Paraguay)
 
 **Author**: Luis Fernando Villalba  
 **Last Updated**: 2026-01-08  
