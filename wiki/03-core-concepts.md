@@ -16,7 +16,7 @@ Cash reconciliation is the process of verifying that the physical cash in a regi
 
 ### Traditional Process (Paper-Based)
 
-**Before CashPilot**, pharmacy cashiers in Paraguay would:
+**Before CashPilot**, cashiers in Paraguay would:
 
 1. **Morning Setup** (15 minutes):
    - Count initial cash in register
@@ -109,7 +109,7 @@ A session tracks:
 **Identity**:
 - Session number (sequential per business)
 - Session date (Paraguay local date)
-- Business (pharmacy location)
+- Business (business location)
 - Cashier (who opened it)
 
 **Timing**:
@@ -319,7 +319,7 @@ else:
 - ✅ Access admin panel
 - ✅ View deleted sessions
 
-**Use Case**: Business owner, pharmacy manager
+**Use Case**: Business owner, business manager
 
 ### Cashier
 
@@ -336,7 +336,7 @@ else:
 - ❌ View audit logs
 - ❌ View deleted sessions
 
-**Use Case**: Pharmacy cashier, shift worker
+**Use Case**: Business cashier, shift worker
 
 ### Business Assignment
 
@@ -359,14 +359,14 @@ Assigned to:
 
 Can create sessions for: San Miguel, Centro only
 Can view sessions from: San Miguel, Centro only
-Cannot view: Other pharmacy sessions
+Cannot view: Other business sessions
 ```
 
 ## Business Locations
 
 ### Multi-Location Support
 
-CashPilot designed for **5-6 pharmacy locations** in Paraguay.
+CashPilot designed for **5-6 business locations** in Paraguay.
 
 **Business Entity Tracks**:
 - Name (e.g., "Farmacia San Miguel")
@@ -376,7 +376,7 @@ CashPilot designed for **5-6 pharmacy locations** in Paraguay.
 - Session count (total sessions created)
 
 **Use Cases**:
-1. **Chain Pharmacies**: Multiple locations under same ownership
+1. **Multi-Location Businesses**: Multiple locations under same ownership
 2. **Franchise**: Different franchisees, centralized management
 3. **Family Business**: Multiple stores, family members as admins
 
@@ -470,7 +470,7 @@ CashPilot designed for **5-6 pharmacy locations** in Paraguay.
 - Manual paper forms still common (CashPilot replaces this)
 
 **Small Business Operations**:
-- Family-owned pharmacies typical
+- Family-owned businesses typical
 - Multiple locations common for successful businesses
 - Manual processes traditional, digital adoption growing
 
@@ -642,5 +642,5 @@ CashPilot designed for **5-6 pharmacy locations** in Paraguay.
 ---
 
 **Last Updated**: 2026-01-08  
-**Domain**: Retail cash reconciliation, Paraguay pharmacy operations  
+**Domain**: Retail cash reconciliation, Paraguay business operations  
 **Complexity**: Medium (clear business rules, multiple payment methods)

@@ -125,7 +125,7 @@ class User(Base):
 
 **File**: `src/cashpilot/models/business.py`
 
-**Purpose**: Physical business locations (pharmacies)
+**Purpose**: Physical business locations (business locations)
 
 ```python
 class Business(Base):

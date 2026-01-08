@@ -108,7 +108,7 @@ def create_app() -> FastAPI:
     # 1. Create FastAPI instance
     app = FastAPI(
         title="CashPilot API",
-        description="Pharmacy cash register reconciliation system",
+        description="Business cash register reconciliation system",
         version="1.0.0",
         docs_url="/docs",
         redoc_url="/redoc",

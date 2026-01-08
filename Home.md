@@ -1,6 +1,6 @@
 # CashPilot Wiki
 
-**Complete technical documentation for CashPilot** — A pharmacy cash register reconciliation system built with FastAPI, PostgreSQL, and modern web technologies.
+**Complete technical documentation for CashPilot** — A cash register reconciliation system built with FastAPI, PostgreSQL, and modern web technologies.
 
 ---
 

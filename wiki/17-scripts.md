@@ -22,7 +22,7 @@ CashPilot includes **5 essential scripts** in the `scripts/` directory:
 
 Populates database with realistic demo data for development and testing:
 
-- **3 pharmacy businesses** with addresses and phone numbers
+- **3 businesses** with addresses and phone numbers
 - **6 cashier users** with realistic names
 - **30 days of cash sessions** with varied reconciliation outcomes
 - **Non-overlapping shifts** (7am-3pm, 3pm-11pm)

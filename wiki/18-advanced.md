@@ -231,7 +231,7 @@ async def list_sessions(
 
 ## Windows 7 Compatibility
 
-CashPilot supports **Windows 7 with Internet Explorer 11** for legacy pharmacy computers.
+CashPilot supports **Windows 7 with Internet Explorer 11** for legacy business computers.
 
 ### CSS Variable Fallbacks
 

@@ -183,7 +183,7 @@ Quick reference guide for CashPilot with command cheat sheets, environment varia
 | Model | Table | Description |
 |-------|-------|-------------|
 | `User` | `users` | System users (Admin/Cashier) |
-| `Business` | `businesses` | Pharmacy locations |
+| `Business` | `businesses` | Business locations |
 | `CashSession` | `cash_sessions` | Cash register sessions |
 | `ExpenseItem` | `expense_items` | Session expenses |
 | `TransferItem` | `transfer_items` | Cash transfers |
@@ -432,7 +432,7 @@ docker compose pull
 
 | Term | Definition |
 |------|------------|
-| **Business** | A pharmacy location (e.g., "Farmacia Central") |
+| **Business** | A business location (e.g., "Farmacia Central") |
 | **Cash Session** | A cashier's shift with cash reconciliation |
 | **Cashier** | User role that operates cash registers |
 | **Admin** | User role with full system access |

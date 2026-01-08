@@ -103,11 +103,11 @@ async def db_session():
 **Usage:**
 ```python
 async def test_create_business(db_session: AsyncSession):
-    business = await BusinessFactory.create(db_session, name="Test Pharmacy")
+    business = await BusinessFactory.create(db_session, name="Test Business")
     await db_session.commit()
     
     assert business.id is not None
-    assert business.name == "Test Pharmacy"
+    assert business.name == "Test Business"
 ```
 
 ### `client` - Authenticated Test Client (Cashier)

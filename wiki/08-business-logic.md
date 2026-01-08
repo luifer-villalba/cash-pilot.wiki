@@ -2,7 +2,7 @@
 
 ## Overview
 
-CashPilot implements pharmacy-specific business logic for cash register reconciliation. This chapter explains the core calculations, validation rules, and business processes that power the system.
+CashPilot implements business-specific business logic for cash register reconciliation. This chapter explains the core calculations, validation rules, and business processes that power the system.
 
 ## Core Concepts
 
@@ -513,7 +513,7 @@ Every edit to a closed session creates an audit log:
 
 ### Why Important
 
-1. **Compliance**: Pharmacy regulations require audit trails
+1. **Compliance**: Business regulations require audit trails
 2. **Fraud prevention**: Detect unauthorized changes
 3. **Training**: Review common mistakes
 4. **Dispute resolution**: Prove what changed and when

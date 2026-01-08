@@ -2,7 +2,7 @@
 
 ## What is CashPilot?
 
-CashPilot is a **pharmacy cash register reconciliation system** designed for multi-location operations in Paraguay. It replaces manual paper-based daily reconciliation processes with automated session tracking, multi-payment method support, and comprehensive audit trails.
+CashPilot is a **cash register reconciliation system** designed for multi-location operations in Paraguay. It replaces manual paper-based daily reconciliation processes with automated session tracking, multi-payment method support, and comprehensive audit trails.
 
 ### The Problem
 
@@ -23,7 +23,7 @@ CashPilot provides:
 - **Automatic calculations**: System calculates expected vs actual cash, flagging discrepancies instantly
 - **Role-based access**: Admins manage users and locations; cashiers handle daily operations
 - **Complete audit trail**: Every edit tracked with who, what, when, and why
-- **Multi-location support**: Manage 5-6 pharmacy locations from single system
+- **Multi-location support**: Manage 5-6 business locations from single system
 - **Real-time insights**: Dashboard shows session status, discrepancies, and trends
 
 ## Who Is It For?
@@ -74,7 +74,7 @@ CashPilot provides:
 - Active/inactive user toggling
 
 ### Business Management
-- Multi-location support (5-6 pharmacies)
+- Multi-location support (5-6 businesses)
 - Assign cashiers to specific locations
 - Track session counts per business
 - Soft delete with restore capability
@@ -127,7 +127,7 @@ CashPilot provides:
 ## Project Goals
 
 ### Short-Term (Q1 2026)
-- ✅ Production deployment for family pharmacy business
+- ✅ Production deployment for family business
 - ✅ 5-6 locations operational
 - ✅ Complete CRUD operations for all entities
 - ✅ Mobile-responsive UI
@@ -147,7 +147,7 @@ CashPilot provides:
 - No cents/centavos
 
 ### Business Context
-- Multiple pharmacy locations common in Paraguay
+- Multiple business locations common in Paraguay
 - Cash still dominant payment method
 - Manual reconciliation traditional approach
 - Bank transfers increasingly popular
@@ -178,7 +178,7 @@ All architectural decisions documented in `/docs/architecture-decisions.md`. Key
 - Admin: `admin@example.com` / `password123`
 - Cashier: `cashier1@business1.com` / `password123`
 
-**Status**: ✅ Operational, used by family pharmacy business in Paraguay
+**Status**: ✅ Operational, used by family business in Paraguay
 
 ## License & Contribution
 
