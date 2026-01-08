@@ -135,8 +135,6 @@ CashPilot provides:
 - Portfolio-ready codebase for job applications
 
 ### Long-Term (Q2-Q4 2026)
-- Demonstrate senior-level backend capabilities
-- Secure remote Python/FastAPI position (USD 6K+/month)
 - Maintain production system for family business
 - Continuous improvements based on real-world usage
 
