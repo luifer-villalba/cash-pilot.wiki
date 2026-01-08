@@ -109,7 +109,7 @@ async def request_id_middleware(request: Request, call_next):
   "request_id": "abc123-def456-ghi789",
   "user_id": "user-uuid-here",
   "level": "info",
-  "timestamp": "2025-01-07T12:34:56.789Z"
+  "timestamp": "2026-01-08T12:34:56.789Z"
 }
 ```
 
@@ -449,7 +449,7 @@ from cashpilot.utils.datetime import business_to_utc, APP_TIMEZONE
 
 @router.post("/sessions")
 async def create_session(
-    session_date: str,  # "2025-01-07"
+    session_date: str,  # "2026-01-08"
     opened_time: str,   # "09:00"
     db: AsyncSession = Depends(get_db)
 ):
@@ -625,7 +625,7 @@ def parse_date_business(date_str: str, time_str: str = "00:00") -> datetime:
         Timezone-aware datetime in UTC
     
     Example:
-        parse_date_business("2025-01-07", "09:00")
+        parse_date_business("2026-01-08", "09:00")
         # → Returns UTC datetime for 9am Paraguay time
     """
     # Parse date and time
@@ -795,6 +795,6 @@ async def create_session(notes: str, db: AsyncSession = Depends(get_db)):
 
 ---
 
-**Last Updated**: 2025-01-07  
+**Last Updated**: 2026-01-08  
 **Version**: 1.0.0  
 **Author**: Luis Fernando Villalba

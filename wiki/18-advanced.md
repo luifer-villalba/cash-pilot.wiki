@@ -76,7 +76,7 @@ async def get_daily_revenue_report(
 DAILY_REVENUE_CACHE_VERSION = "v2"  # Last changed: 2025-01-05 (fixed discount logic)
 
 # Weekly trend calculations
-WEEKLY_TREND_CACHE_VERSION = "v4"  # Last changed: 2025-01-07 (added payment methods)
+WEEKLY_TREND_CACHE_VERSION = "v4"  # Last changed: 2026-01-08 (added payment methods)
 
 # Monthly summary calculations
 MONTHLY_SUMMARY_CACHE_VERSION = "v1"  # Initial version
@@ -634,6 +634,6 @@ async def close_session(session_id: UUID, db: AsyncSession):
 
 ---
 
-**Last Updated**: 2025-01-07  
+**Last Updated**: 2026-01-08  
 **Version**: 1.0.0  
 **Author**: Luis Fernando Villalba

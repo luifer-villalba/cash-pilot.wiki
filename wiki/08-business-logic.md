@@ -507,7 +507,7 @@ Every edit to a closed session creates an audit log:
   "changes": {
     "bank_transfer": {"old": 100000, "new": 150000}
   },
-  "created_at": "2025-01-07T20:00:00Z"
+  "created_at": "2026-01-08T20:00:00Z"
 }
 ```
 
@@ -556,6 +556,6 @@ Every edit to a closed session creates an audit log:
 
 ---
 
-**Last Updated**: 2025-01-07  
+**Last Updated**: 2026-01-08  
 **Version**: 1.0.0  
 **Author**: Luis Fernando Villalba

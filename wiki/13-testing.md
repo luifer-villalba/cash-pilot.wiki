@@ -872,6 +872,6 @@ async def test_async_endpoint():
 
 ---
 
-**Last Updated**: 2025-01-07  
+**Last Updated**: 2026-01-08  
 **Version**: 1.0.0  
 **Author**: Luis Fernando Villalba

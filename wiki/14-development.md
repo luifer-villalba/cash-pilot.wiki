@@ -492,7 +492,7 @@ docker compose exec app alembic revision -m "custom_migration"
 
 Revision ID: abc123def456
 Revises: prev_revision
-Create Date: 2025-01-07 10:00:00.000000
+Create Date: 2026-01-08 10:00:00.000000
 """
 
 from alembic import op
@@ -869,6 +869,6 @@ make migrate
 
 ---
 
-**Last Updated**: 2025-01-07  
+**Last Updated**: 2026-01-08  
 **Version**: 1.0.0  
 **Author**: Luis Fernando Villalba

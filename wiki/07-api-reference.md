@@ -415,8 +415,8 @@ List cash sessions with filtering.
     "business_id": "uuid",
     "cashier_id": "uuid",
     "status": "CLOSED",
-    "opened_time": "2025-01-07T08:00:00Z",
-    "closed_time": "2025-01-07T18:00:00Z",
+    "opened_time": "2026-01-08T08:00:00Z",
+    "closed_time": "2026-01-08T18:00:00Z",
     "initial_cash": 1000000,
     "final_cash": 1500000,
     "envelope": 0,
@@ -446,7 +446,7 @@ Create new cash session (open shift).
 {
   "business_id": "uuid",
   "initial_cash": 1000000,
-  "opened_time": "2025-01-07T08:00:00Z"  // optional, defaults to now
+  "opened_time": "2026-01-08T08:00:00Z"  // optional, defaults to now
 }
 ```
 
@@ -457,7 +457,7 @@ Create new cash session (open shift).
   "business_id": "uuid",
   "cashier_id": "uuid",
   "status": "OPEN",
-  "opened_time": "2025-01-07T08:00:00Z",
+  "opened_time": "2026-01-08T08:00:00Z",
   "initial_cash": 1000000
 }
 ```
@@ -484,7 +484,7 @@ Close session and calculate reconciliation.
   "debit_card": 150000,
   "bank_transfer": 100000,
   "credit_payments_collected": 0,
-  "closed_time": "2025-01-07T18:00:00Z"  // optional
+  "closed_time": "2026-01-08T18:00:00Z"  // optional
 }
 ```
 
@@ -650,7 +650,7 @@ Get audit trail for session edits (admin only).
         "new": 150000
       }
     },
-    "created_at": "2025-01-07T20:00:00Z"
+    "created_at": "2026-01-08T20:00:00Z"
   }
 ]
 ```
@@ -803,6 +803,6 @@ app.add_middleware(
 
 ---
 
-**Last Updated**: 2025-01-07  
+**Last Updated**: 2026-01-08  
 **Version**: 1.0.0  
 **Author**: Luis Fernando Villalba

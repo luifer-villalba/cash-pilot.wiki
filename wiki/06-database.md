@@ -625,7 +625,7 @@ local_time = to_local(session.created_at)  # Convert to Paraguay time (UTC-3)
 ```python
 from cashpilot.utils.datetime import today_local
 
-today = today_local()  # 2025-01-07 in Paraguay
+today = today_local()  # 2026-01-08 in Paraguay
 sessions = await db.execute(
     select(CashSession).where(CashSession.session_date == today)
 )
@@ -639,6 +639,6 @@ sessions = await db.execute(
 
 ---
 
-**Last Updated**: 2025-01-07  
+**Last Updated**: 2026-01-08  
 **Total Tables**: 10  
 **Total Models**: 10 ORM + 20 Pydantic schemas
